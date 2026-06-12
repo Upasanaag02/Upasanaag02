@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**Upasanaag02/Upasanaag02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Upasana Agrawal! 👋
 
-Here are some ideas to get you started:
+🎓 Dual Degree — MSc Physics + BTech Mathematics & Computing  
+🏫 BITS Pilani, Hyderabad Campus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🙋‍♀️ About Me
+- 🔭 Exploring Machine Learning and Data Science
+- 🌱 Currently learning NLP and Deep Learning
+- 💡 Interested in applying ML to real-world problems
+
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![ML](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat)
+![NLP](https://img.shields.io/badge/NLP-green?style=flat)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas)
+
+## 🚀 Projects
+- 🫀 [Heart Stroke Predictor](https://github.com/Upasanaag02/heart_stroke_predictor) — Live ML web app (88% accuracy)
+- 🎭 [Emotions Classifier](https://github.com/Upasanaag02/emotions-classifier-nlp) — NLP text classification
