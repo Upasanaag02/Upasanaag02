@@ -19,3 +19,4 @@
 ## 🚀 Projects
 - 🫀 [Heart Stroke Predictor](https://github.com/Upasanaag02/heart_stroke_predictor) — Live ML web app (88% accuracy)
 - 🎭 [Emotions Classifier](https://github.com/Upasanaag02/emotions-classifier-nlp) — NLP text classification
+- 🎬 [CineMatch](https://github.com/Upasanaag02/movie-recommender) — Movie Recommendation System using NLP & TF-IDF | [Live App](https://cinematche.streamlit.app)
